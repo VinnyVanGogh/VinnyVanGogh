@@ -13,7 +13,7 @@
 I architect multi-agent engineering systems, full-stack TypeScript/React & Python platforms, and production MCP/RAG infrastructure.  
 Anthropic-certified across Claude Code, API, MCP, and Agent Skills.
 
-📧 [vince.vasile@vinny-van-gogh.com](mailto:vince.vasile@vinny-van-gogh.com) · 💼 [LinkedIn](https://linkedin.com/in/vincevasile) · 🌿 [rhizomegardens.com](https://www.rhizomegardens.com)
+📧 [VinceVasile@vinny-van-gogh.com](mailto:VinceVasile@vinny-van-gogh.com) · 💼 [LinkedIn](https://linkedin.com/in/vincevasile) · 🌿 [rhizomegardens.com](https://www.rhizomegardens.com)
 
 </div>
 
